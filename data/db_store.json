@@ -1,0 +1,227 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Earrings",
+      "slug": "earrings",
+      "description": "Refined drop, hoop, and stud styles adorned with meticulous detailing."
+    },
+    {
+      "id": 2,
+      "name": "Necklaces",
+      "slug": "necklaces",
+      "description": "Stunning solid gold chains, gemstone pendants, and collar statement-pieces."
+    },
+    {
+      "id": 3,
+      "name": "Bracelets",
+      "slug": "bracelets",
+      "description": "Structured bangles, delicate link chains, and cuff designs crafted to gleam."
+    },
+    {
+      "id": 4,
+      "name": "Rings",
+      "slug": "rings",
+      "description": "Exceptional bands, solitaire rings, and pavé collections of quiet luxury."
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Aurelia Drop Earrings",
+      "description": "Sculpted in 18k yellow gold, these fluid drop earrings mimic the natural, organic flow of liquid metal. Lightweight yet robustly statement.",
+      "category_id": 1,
+      "base_price": 1450,
+      "discount_amount": 200,
+      "image_url": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=600&auto=format&fit=crop",
+      "is_featured": true
+    },
+    {
+      "id": 2,
+      "name": "Siren Baroque Pearl Drops",
+      "description": "Selected with precision, each unique fresh-water baroque pearl is accented by a hand-set diamond cluster atop a gold stem.",
+      "category_id": 1,
+      "base_price": 1950,
+      "discount_amount": 0,
+      "image_url": "https://images.unsplash.com/photo-1596944210900-34fa3df31519?q=80&w=600&auto=format&fit=crop",
+      "is_featured": false
+    },
+    {
+      "id": 3,
+      "name": "Elysian Link Necklace",
+      "description": "Bold yet elegant. A heavy, hand-polished 18k gold flat curb link necklace that lies beautifully flat against the collarbone.",
+      "category_id": 2,
+      "base_price": 4200,
+      "discount_amount": 450,
+      "image_url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=600&auto=format&fit=crop",
+      "is_featured": true
+    },
+    {
+      "id": 4,
+      "name": "Solstice Radiant Pendant",
+      "description": "A brilliant-cut golden citrine captured within a secure, custom-sculpted bevel setting. Suspended from an ultra-fine 16-inch rope chain.",
+      "category_id": 2,
+      "base_price": 2100,
+      "discount_amount": 0,
+      "image_url": "https://images.unsplash.com/photo-1611085583191-a3b1a3a355db?q=80&w=600&auto=format&fit=crop",
+      "is_featured": false
+    },
+    {
+      "id": 5,
+      "name": "Astral Tapered Cuff",
+      "description": "A minimal, tapered open bangle that hugs the wrist with exquisite tension. Perfect for stacking or standing proudly as a solo statement.",
+      "category_id": 3,
+      "base_price": 2800,
+      "discount_amount": 200,
+      "image_url": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600&auto=format&fit=crop",
+      "is_featured": true
+    },
+    {
+      "id": 6,
+      "name": "Petite Hammered Bangle",
+      "description": "Dainty interlocking delicate circles with a hand-hammered organic finish. Fastens with our signature bespoke T-bar toggle clasp.",
+      "category_id": 3,
+      "base_price": 980,
+      "discount_amount": 0,
+      "image_url": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=600&auto=format&fit=crop",
+      "is_featured": false
+    },
+    {
+      "id": 7,
+      "name": "Ascent Ridge Band",
+      "description": "A structural, chisel-carved band featuring architectural lines. A luxurious weight of pure 18k solid gold.",
+      "category_id": 4,
+      "base_price": 1650,
+      "discount_amount": 0,
+      "image_url": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=600&auto=format&fit=crop",
+      "is_featured": true
+    },
+    {
+      "id": 8,
+      "name": "Adria Baguette Diamond Ring",
+      "description": "Three conflict-free baguette-cut diamonds arrayed horizontally in a modern bezel on a rounded knife-edge solid platinum band.",
+      "category_id": 4,
+      "base_price": 3400,
+      "discount_amount": 300,
+      "image_url": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=600&auto=format&fit=crop",
+      "is_featured": false
+    },
+    {
+      "id": 9,
+      "name": "Test for bracelet",
+      "description": "test for bracelet",
+      "category_id": 3,
+      "base_price": 6000,
+      "discount_amount": 1000,
+      "image_url": "https://res.cloudinary.com/dflz9ldnf/image/upload/f_auto,q_auto/family-fv_kqhada",
+      "is_featured": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "KV-759441",
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "name": "Siren Baroque Pearl Drops",
+            "description": "Selected with precision, each unique fresh-water baroque pearl is accented by a hand-set diamond cluster atop a gold stem.",
+            "category_id": 1,
+            "base_price": 1950,
+            "discount_amount": 0,
+            "image_url": "https://images.unsplash.com/photo-1596944210900-34fa3df31519?q=80&w=600&auto=format&fit=crop",
+            "is_featured": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 3,
+            "name": "Elysian Link Necklace",
+            "description": "Bold yet elegant. A heavy, hand-polished 18k gold flat curb link necklace that lies beautifully flat against the collarbone.",
+            "category_id": 2,
+            "base_price": 4200,
+            "discount_amount": 450,
+            "image_url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=600&auto=format&fit=crop",
+            "is_featured": true
+          },
+          "quantity": 1
+        }
+      ],
+      "total": 5700,
+      "customerName": "Allu pande",
+      "customerEmail": "allu@gmail.com",
+      "createdAt": "2026-06-08T07:48:27.115Z"
+    },
+    {
+      "id": "KV-553358",
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "name": "Siren Baroque Pearl Drops",
+            "description": "Selected with precision, each unique fresh-water baroque pearl is accented by a hand-set diamond cluster atop a gold stem.",
+            "category_id": 1,
+            "base_price": 1950,
+            "discount_amount": 0,
+            "image_url": "https://images.unsplash.com/photo-1596944210900-34fa3df31519?q=80&w=600&auto=format&fit=crop",
+            "is_featured": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 3,
+            "name": "Elysian Link Necklace",
+            "description": "Bold yet elegant. A heavy, hand-polished 18k gold flat curb link necklace that lies beautifully flat against the collarbone.",
+            "category_id": 2,
+            "base_price": 4200,
+            "discount_amount": 450,
+            "image_url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=600&auto=format&fit=crop",
+            "is_featured": true
+          },
+          "quantity": 1
+        }
+      ],
+      "total": 5700,
+      "customerName": "Ayush Shrestha",
+      "customerEmail": "ayshrestha@deerhold.com",
+      "createdAt": "2026-06-08T07:48:03.331Z"
+    },
+    {
+      "id": "KV-340760",
+      "items": [
+        {
+          "product": {
+            "id": 1,
+            "name": "Aurelia Drop Earrings",
+            "description": "Sculpted in 18k yellow gold, these fluid drop earrings mimic the natural, organic flow of liquid metal. Lightweight yet robustly statement.",
+            "category_id": 1,
+            "base_price": 1450,
+            "discount_amount": 150,
+            "image_url": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=600&auto=format&fit=crop",
+            "is_featured": true
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 5,
+            "name": "Astral Tapered Cuff",
+            "description": "A minimal, tapered open bangle that hugs the wrist with exquisite tension. Perfect for stacking or standing proudly as a solo statement.",
+            "category_id": 3,
+            "base_price": 2800,
+            "discount_amount": 200,
+            "image_url": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600&auto=format&fit=crop",
+            "is_featured": true
+          },
+          "quantity": 1
+        }
+      ],
+      "total": 3900,
+      "customerName": "Ayush Shrestha",
+      "customerEmail": "ayshrestha@deerhold.com",
+      "createdAt": "2026-06-08T04:38:08.764Z"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-brand-taupe: #5e5146;
+  --color-brand-beige: #e0dbcf;
+  --color-brand-brown: #593416;
+  --color-brand-parchment: #dfdcd2;
+  --color-brand-tan: #b8a496;
+}
+
+/* Base resets & transitions */
+body {
+  background-color: #dfdcd2; /* brand-parchment */
+  color: #5e5146; /* brand-taupe body text */
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: #593416; /* brand-brown headings */
+}
+
+/* Geometric balance design element */
+.geometric-rotate-square {
+  transform: rotate(45deg);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Custom fade effects for smooth transitions with motion or standard CSS */
+.luxury-fade {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-underline {
+  position: relative;
+}
+.luxury-underline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: #D4AF37;
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+.luxury-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
