@@ -2,5 +2,7 @@
   "name": "Kvell Fine Jewelry",
   "description": "A high-end, minimalist quiet-luxury e-commerce application for Kvell Fine Jewelry, featuring an elegant catalog and a seamless admin inventory control panel.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
